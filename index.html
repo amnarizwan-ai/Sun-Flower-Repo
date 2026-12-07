@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green World | Gardening & Home Plants</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #173622; background: #fff; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 18px max(5%, calc((100% - 1200px)/2)); background: #fff; }
+    .brand { display: flex; align-items: center; gap: 12px; color: #155b26; }
+    .brand-mark { font-size: 42px; line-height: 1; }
+    .brand h1 { margin: 0; font-size: 28px; color: #123c20; }
+    .brand p { margin: 4px 0 0; font-size: 14px; color: #31483a; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; }
+    nav a { color: #17251b; text-decoration: none; padding: 11px 16px; border-radius: 8px; font-weight: 600; }
+    nav a:hover, nav a.active { background: #176a21; color: #fff; }
+    .hero { min-height: 330px; display: flex; align-items: center; padding: 48px max(7%, calc((100% - 1160px)/2)); color: white; background: linear-gradient(90deg, rgba(9,48,18,.88), rgba(9,48,18,.22)), url('garden-banner.png') center 42%/cover; }
+    .hero-content { max-width: 520px; }
+    .hero h2 { margin: 0 0 14px; font-size: clamp(36px, 5vw, 56px); line-height: 1.05; }
+    .hero p { font-size: 19px; line-height: 1.5; margin: 0 0 24px; }
+    .button { display: inline-block; padding: 12px 22px; border: 2px solid white; border-radius: 30px; color: white; background: #176a21; text-decoration: none; font-weight: 700; }
+    .benefits { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; padding: 22px max(6%, calc((100% - 1180px)/2)); background: #edf5e9; }
+    .benefit { display: flex; align-items: center; gap: 14px; padding: 4px 12px; }
+    .benefit .icon { font-size: 34px; }
+    .benefit h3 { margin: 0 0 5px; font-size: 19px; color: #155b26; }
+    .benefit p { margin: 0; line-height: 1.4; font-size: 14px; }
+    main { max-width: 1200px; margin: auto; padding: 28px 24px 34px; }
+    .section-title { display: flex; align-items: center; gap: 24px; margin: 0 0 22px; text-align: center; color: #123c20; font-size: 34px; }
+    .section-title:before, .section-title:after { content: ""; height: 1px; background: #39734a; flex: 1; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .card { overflow: hidden; border-radius: 12px; background: #edf5e9; text-align: center; }
+    .card img { width: 100%; height: 175px; object-fit: cover; display: block; }
+    .card .emoji { height: 175px; display: grid; place-items: center; font-size: 80px; background: linear-gradient(135deg, #d9ebce, #8fbe7c); }
+    .card-content { padding: 15px 16px 18px; }
+    .card h3 { margin: 0 0 7px; color: #123c20; font-size: 21px; }
+    .card p { margin: 0; line-height: 1.45; }
+    .about { margin-top: 30px; padding: 24px; background: #f6f9f3; border-left: 5px solid #2c7a36; border-radius: 8px; }
+    .about h2 { margin-top: 0; color: #155b26; }
+    footer { background: #124c27; color: white; padding: 32px max(6%, calc((100% - 1180px)/2)) 0; }
+    .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1.2fr 1fr; gap: 28px; padding-bottom: 28px; }
+    footer h3 { margin: 0 0 14px; }
+    footer p { line-height: 1.5; margin: 6px 0; }
+    footer a { color: white; text-decoration: none; display: block; margin: 8px 0; }
+    footer a:hover { text-decoration: underline; }
+    .copyright { text-align: center; border-top: 1px solid rgba(255,255,255,.25); padding: 15px; font-size: 14px; }
+    @media (max-width: 800px) {
+      header { flex-direction: column; padding: 18px 5%; }
+      nav { justify-content: center; }
+      .benefits { grid-template-columns: 1fr; padding: 18px 5%; }
+      .cards { grid-template-columns: 1fr; }
+      .card img, .card .emoji { height: 220px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .hero { padding: 42px 7%; }
+    }
+    @media (max-width: 480px) {
+      nav a { padding: 9px 10px; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .section-title { font-size: 27px; gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">🌱</div>
+      <div><h1>Green World</h1><p>Gardening &amp; Home Plants</p></div>
+    </div>
+    <nav aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#tips">Tips</a>
+      <a href="#plants">Plants</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h2>Grow Your Own Green Space</h2>
+      <p>Simple tips and ideas to create a beautiful and healthy garden at home.</p>
+      <a class="button" href="#tips">Explore Tips →</a>
+    </div>
+  </section>
+
+  <section class="benefits" aria-label="Gardening benefits">
+    <div class="benefit"><span class="icon">🌿</span><div><h3>Healthy Plants</h3><p>Choose the right plants for your space.</p></div></div>
+    <div class="benefit"><span class="icon">♻️</span><div><h3>Eco Friendly</h3><p>Support a cleaner and greener planet.</p></div></div>
+    <div class="benefit"><span class="icon">♡</span><div><h3>Wellness</h3><p>Gardening can help you relax and feel good.</p></div></div>
+  </section>
+
+  <main>
+    <section id="plants">
+      <h2 class="section-title">Popular Plants</h2>
+      <div class="cards" id="gallery">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=80" alt="Pink flowers in bloom">
+          <div class="card-content"><h3>Flowering Plants</h3><p>Add colour and beauty to your garden.</p></div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1618375569909-3c8616cf7733?auto=format&fit=crop&w=900&q=80" alt="Fresh green herbs growing in a pot">
+          <div class="card-content"><h3>Fresh Herbs</h3><p>Grow useful herbs right at home.</p></div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?auto=format&fit=crop&w=900&q=80" alt="Small indoor succulents in pots">
+          <div class="card-content"><h3>Indoor Plants</h3><p>Discover easy-care plants for your home.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2>Welcome to Green World</h2>
+      <p>Our goal is to make gardening simple and enjoyable for everyone. Start with one plant, learn what it needs, and watch your green space grow.</p>
+    </section>
+
+    <section class="about" id="tips">
+      <h2>Three Simple Gardening Tips</h2>
+      <p><strong>Water wisely:</strong> Check the soil before watering. <strong>Find the right light:</strong> Different plants need different amounts of sunlight. <strong>Care for the soil:</strong> Use suitable potting mix and compost when appropriate.</p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-grid">
+      <div><h3>🌱 Green World</h3><p>A simple gardening resource to help you grow, care for and enjoy plants at home.</p></div>
+      <div><h3>Quick Links</h3><a href="#home">› Home</a><a href="#about">› About Us</a><a href="#tips">› Gardening Tips</a><a href="#plants">› Plant Gallery</a></div>
+      <div><h3>Contact Us</h3><p>✉ info@greenworld.example</p><p>⌖ Lahore, Pakistan</p></div>
+      <div><h3>Explore</h3><p>Learn about plants, discover gardening ideas, and create your own green corner.</p></div>
+    </div>
+    <div class="copyright">© 2026 Green World. All rights reserved.</div>
+  </footer>
+</body>
+</html>
